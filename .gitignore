@@ -1,0 +1,89 @@
+# ─── Dependencies ──────────────────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.*
+
+# Yarn Berry
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# ─── Next.js ───────────────────────────────────────────────────────────────
+.next/
+out/
+build/
+
+# ─── Environment variables ─────────────────────────────────────────────────
+# Commit .env.example (plantilla sin secretos), ignorar todo lo demás
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.production
+# Permitir el archivo de ejemplo (sin secretos)
+!.env.example
+
+# ─── Base de datos ─────────────────────────────────────────────────────────
+*.sql.bak
+*.dump
+/backups/
+/db-dumps/
+
+# ─── Testing / Coverage ────────────────────────────────────────────────────
+/coverage/
+.nyc_output/
+
+# ─── TypeScript ────────────────────────────────────────────────────────────
+*.tsbuildinfo
+next-env.d.ts
+
+# ─── Logs ──────────────────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ─── OS ────────────────────────────────────────────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ─── IDEs & Editores ───────────────────────────────────────────────────────
+# VS Code – ignorar configuración personal, mantener extensiones/settings compartidos
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+
+# JetBrains (WebStorm, etc.)
+.idea/
+*.iml
+
+# Vim / Emacs
+*.swp
+*.swo
+*~
+\#*\#
+
+# ─── Miscelánea ────────────────────────────────────────────────────────────
+*.pem
+.vercel
+.turbo/
+.cache/
+dist/
